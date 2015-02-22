@@ -1,4 +1,4 @@
-## Welcome to Curious Actors!
+**Welcome to Curious Actors!**
 
 "Curious Actors" is a project aimed at exploring strong AI using Python. If you haven't read our presentation detailing the concept and what we are aiming for, [please do so now](http://bit.ly/1CYMJrW).
 
