@@ -1,5 +1,3 @@
-## WIP
-
 * PEP 8: https://www.python.org/dev/peps/pep-0008/
 ** Only exception right now: Tabs instead of spaces (should be converted soon)
 * Keep code clean and understandable, use comments
