@@ -2,7 +2,7 @@
 
 "Curious Actors" is a project aimed at exploring strong AI using Python. If you haven't read our presentation detailing the concept and what we are aiming for, [please do so now](http://bit.ly/1CYMJrW).
 
-### What is this all about?
+## What is this all about?
 
 The program consists of a core that loads, parses and initialises objects based on JSON contained in the multiverse/universe/automaton files. It is important to know that there may be multiple universes with different objects and any number of automatons in each one.
 
@@ -18,14 +18,14 @@ The program consists of a core that loads, parses and initialises objects based 
 * Set all program arguments to point to universe/automaton files and set it to auto-initialise
 * Run without arguments and use key-based commands to load/initialise the universe(s) and automaton(s)
 
-### List of technologies
+## List of technologies
 
 * Python
 * Virtualenv
 * Vagrant / Ansible
 * Pattern
 
-### Contributing
+## Contributing
 
 * Use Github for everything
 ** Issues
@@ -35,7 +35,7 @@ The program consists of a core that loads, parses and initialises objects based 
 * The presentation will contain updates to the requirements specification which will then be translated into issues
 * Follow the guidelines (separate wiki entry)
 
-### Project structure
+## Project structure
 
 * virtualenv
 * src/
@@ -43,10 +43,10 @@ The program consists of a core that loads, parses and initialises objects based 
 * run.sh
 * install.sh
 
-### Installation
+## Installation
 
 * run ./install.sh in bash
 
-### Execution
+## Execution
 
 * run ./run.sh (type --h or --help for information on arguments)
