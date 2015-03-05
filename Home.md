@@ -1,7 +1,9 @@
 Welcome to **Curious Actors**, a project aiming to explore strong AI using Python.
 
-* **Presentation & requirements:** If you haven't read our presentation detailing the concept and what we are aiming for, [please do so now](http://bit.ly/1CYMJrW). The presentation contains the requirements specification.
-* **News & discussion:** Check out [lemiffe's Medium blog](http://medium.com/@lemiffe).
-* **Tech spec & tasks:** Everything is right here! Start by reading the [introduction](https://github.com/lemiffe/curious-actors/wiki/01.-Introduction).
+**These links should help you get started:**
+* [Presentation and requirements](http://bit.ly/1CYMJrW) (full version)
+* [Presentation and requirements](http://j.mp/curious-actors-py) (shorter, focused on Python/code)
+* [News and AI discussion](http://medium.com/@lemiffe)
+* [Tech spec and task list](https://github.com/lemiffe/curious-actors/wiki/01.-Introduction) (all here on Github)
 
 Questions? Contact [@lemiffe on twitter](http://www.twitter.com/lemiffe)!
